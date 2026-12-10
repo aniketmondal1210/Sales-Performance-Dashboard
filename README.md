@@ -82,7 +82,8 @@ Sales-Performance-Dashboard/
 │   └── Sales_Performance_Dashboard.xlsx
 │
 └── Screenshots/
-    └── dashboard-preview.png
+    └── Part1.png
+    └── Part2.png
 ```
 
 ## 🚀 How to Use
